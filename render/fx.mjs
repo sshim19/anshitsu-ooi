@@ -30,8 +30,8 @@ export const MID_Y = constants.MID_Y ?? 0.5;
 export const MID_R = constants.MID_R ?? 0;
 export const PLACE_TIME = constants.PLACE_TIME ?? 1.2;
 
-export const LESSON_TEXT = "明るいところを覆い、暗いところを焼き込む";
-export const LESSON_SUB = "頭を上げると焼きは大きくなり、光は弱くなります";
+export const LESSON_TEXT = "明るいところは指を置いて覆い、暗いところは指を離す";
+export const LESSON_SUB = "上へずらすと焼きは大きくなり、光は弱くなります";
 
 const FONT = `"Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif`;
 
