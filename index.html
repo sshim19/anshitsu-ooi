@@ -28,19 +28,19 @@
             <button type="button" class="btn-finish" id="btn-finish" hidden disabled aria-disabled="true">仕舞う</button>
           </header>
 
-          <canvas id="game" width="844" height="390" aria-label="プレイ画面。左で引き伸ばし機の高さを決め、右で覆いを当てます"></canvas>
+          <canvas id="game" width="844" height="390" aria-label="プレイ画面。左の親指を縦の溝で上下にずらし、右の親指を盤の上に置いて光をさえぎります"></canvas>
 
           <div class="hud" id="play-hud" hidden>
             <p class="hud-time" id="hud-time"></p>
           </div>
 
-          <p class="hint hint-left" id="hint-left" hidden>高さを決める</p>
-          <p class="hint hint-right" id="hint-right" hidden>覆いを当てる</p>
+          <p class="hint hint-left" id="hint-left" hidden>上下にずらす</p>
+          <p class="hint hint-right" id="hint-right" hidden>置いて光をさえぎる</p>
 
           <section class="panel" id="screen-title">
             <h1 tabindex="-1">暗室の覆い</h1>
-            <p class="lead">左の指で引き伸ばし機の高さを決め、右の指で覆いを当てて、今日の焼きを見本の濃淡に近づけます。</p>
-            <p class="rule">横向きで遊びます。左手で引き伸ばし機の頭を上下させます。高くすると焼きは大きくなりますが、光が弱くなるぶん、露光に時間がかかります。右手で覆いを動かし、明るいところは覆って光をさえぎり、暗いところには光を足します。同じ日なら、だれが遊んでも同じネガです。時間が来ると、そこまでの結果で終わります。</p>
+            <p class="lead">左の親指を縦の溝で上下にずらすと、焼きの大きさが変わります。右の親指を盤の上に置くと、その場所の光がさえぎられます。今日の見本の濃さに近づけます。</p>
+            <p class="rule">横向きで遊びます。左の親指を縦の溝の上へずらすと焼きは大きくなりますが、光が弱くなるので、仕上がりまで時間がかかります。右の親指を右の盤の上に置くと、その場所の光がさえぎられます。明るいところは指を置いて覆い、暗いところは指を離して光を通します。一枚が濃くなりすぎても、その場では終わりません。同じ日なら、だれが遊んでも同じネガです。時間が来ると、そこまでの結果で終わります。</p>
             <div class="title-preview-wrap">
               <p>今日の像</p>
               <canvas id="title-preview" width="240" height="100" aria-hidden="true"></canvas>
