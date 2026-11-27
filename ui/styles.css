@@ -227,8 +227,8 @@ body.is-playing,
 }
 
 .hint-left {
-  left: 6%;
-  top: 60%;
+  left: 4%;
+  top: 48%;
   bottom: auto;
   width: 28%;
   text-align: center;
@@ -238,9 +238,9 @@ body.is-playing,
 
 .hint-right {
   right: 5%;
-  top: 58%;
+  top: 42%;
   bottom: auto;
-  width: 28%;
+  width: 30%;
   text-align: center;
   letter-spacing: 0.06em;
   line-height: 1.35;
